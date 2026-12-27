@@ -1,0 +1,2 @@
+control_customers,free_delivery_customers,control_mean_cm,free_delivery_mean_cm,difference,t_statistic,p_value,standard_error,degrees_of_freedom,ci_lower_95,ci_upper_95,statistically_significant
+20902,21098,303.45997069621865,294.7865012658848,-8.673469430333853,-3.1017018437766097,0.001925391167701059,2.7963582146803314,41997.809589618475,-14.154388777410308,-3.192550083257399,True

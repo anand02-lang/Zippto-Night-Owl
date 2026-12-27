@@ -1,0 +1,3 @@
+experiment_group,assigned_customers,customers_with_orders,total_delivered_orders,conversion_rate_percentage,orders_per_assigned_customer,average_order_value,total_gmv,total_discount,total_delivery_fee
+control,20902,18716,85476,89.54,4.089,558.26,47717870.06,989710.69,1418030.0
+free_delivery,21098,18899,88994,89.58,4.218,558.77,49727492.56,1030635.15,1098600.0

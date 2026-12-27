@@ -1,0 +1,3 @@
+experiment_group,assigned_customers,delivered_orders,night_orders,variable_contribution_margin,allocated_night_store_cost,total_contribution_margin,contribution_margin_per_order,contribution_margin_per_assigned_customer
+control,18716,85476,13899,7362060.46,1019140.15,6342920.31,74.21,338.9
+free_delivery,18899,88994,14708,7297865.45,1078459.85,6219405.6,69.89,329.09
